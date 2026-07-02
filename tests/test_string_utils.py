@@ -6,6 +6,13 @@ def test_reverse_string():
     assert reverse_string("") == ""
 
 
+def test_is_palindrome():
+    assert is_palindrome("racecar") is True
+    assert is_palindrome("nurses run") is True
+    assert is_palindrome("hello") is False
+    assert is_palindrome("") is True
+
+
 def test_count_vowels():
     assert count_vowels("hello world") == 3
     assert count_vowels("xyz") == 0
